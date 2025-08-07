@@ -1,3 +1,3 @@
-# Have Fun  
+# Progress Report
 
-Enjoy the assignment. Let me know if you have any questions.
+Your Progress Report will appear here once I have graded a few assignments.
